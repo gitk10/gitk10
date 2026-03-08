@@ -1,10 +1,11 @@
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=600&height=30&lines=Software+Engineer+%7C+Search+%26+Recommendation+Systems;NLP+%7C+LLMs+%7C+Machine+Learning;Building+intelligent+search+experiences" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=600&height=30&lines=Search+%26+Recommendation+Systems;NLP+%7C+LLMs+%7C+Machine+Learning;Building+intelligent+search+experiences" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/thakkarketan"><img src="https://img.shields.io/badge/LinkedIn-thakkarketan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-  <a href="https://github.com/gitk10"><img src="https://img.shields.io/badge/GitHub-gitk10-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://github.com/gitk10"><img src="https://img.shields.io/badge/GitHub-gitk10-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>&nbsp;
+  <a href="https://x.com/ketanlabs"><img src="https://img.shields.io/badge/X-ketanlabs-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 </p>
 
 <br/>
@@ -32,7 +33,7 @@ Shipping research to production — search ranking, semantic retrieval, personal
 **Languages** &nbsp;
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 
 **AI / ML** &nbsp;
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
